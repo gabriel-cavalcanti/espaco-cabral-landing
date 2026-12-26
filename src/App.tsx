@@ -6,6 +6,7 @@ import { Header } from './components/Header'
 import { Hero } from './components/Hero'
 import { LocationSection } from './components/LocationSection'
 import { ServicesSection } from './components/ServicesSection'
+import { SocialProofSection } from './components/SocialProofSection'
 
 export default function App() {
   return (
@@ -14,8 +15,9 @@ export default function App() {
         <Header />
         <main>
           <Hero />
-          <ServicesSection />
           <AboutSection />
+          <ServicesSection />
+          <SocialProofSection />
           <LocationSection />
         </main>
         <Footer />

@@ -47,11 +47,11 @@ export function AboutSection() {
   return (
     <section
       id="sobre"
-      className="relative overflow-hidden border-t border-beige/90 bg-cream py-16 sm:py-20 lg:py-24"
+      className="relative overflow-hidden border-t border-beige bg-[#F5EFEA] py-16 sm:py-20 lg:py-24"
       style={{
         backgroundImage: [
-          'radial-gradient(ellipse 52% 56% at 10% 45%, rgba(239, 231, 224, 0.72) 0%, transparent 74%)',
-          'radial-gradient(ellipse 45% 45% at 92% 18%, rgba(230, 213, 206, 0.32) 0%, transparent 72%)',
+          'radial-gradient(ellipse 54% 56% at 10% 45%, rgba(250, 247, 244, 0.72) 0%, transparent 74%)',
+          'radial-gradient(ellipse 45% 45% at 92% 18%, rgba(230, 213, 206, 0.36) 0%, transparent 72%)',
         ].join(', '),
       }}
     >
