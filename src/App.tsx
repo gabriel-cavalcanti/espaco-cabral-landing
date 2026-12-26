@@ -1,6 +1,10 @@
 import { MotionConfig } from 'framer-motion'
+import { AboutSection } from './components/AboutSection'
+import { FloatingWhatsApp } from './components/FloatingWhatsApp'
+import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
+import { LocationSection } from './components/LocationSection'
 import { ServicesSection } from './components/ServicesSection'
 
 export default function App() {
@@ -11,7 +15,11 @@ export default function App() {
         <main>
           <Hero />
           <ServicesSection />
+          <AboutSection />
+          <LocationSection />
         </main>
+        <Footer />
+        <FloatingWhatsApp />
       </div>
     </MotionConfig>
   )

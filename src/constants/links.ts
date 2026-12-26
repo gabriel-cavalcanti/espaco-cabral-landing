@@ -24,3 +24,22 @@ export const SOCIAL_LINKS = {
   instagram: 'https://instagram.com/espaco.cabral',
   tiktok: 'https://tiktok.com/@espacocabrall',
 } as const
+
+export const CONTACT_INFO = {
+  whatsappDisplay: '(81) 99691-1949',
+  instagramHandle: '@espaco.cabral',
+  tiktokHandle: '@espacocabrall',
+} as const
+
+export const LOCATION_INFO = {
+  title: 'Espaço Cabral — Olinda',
+  address:
+    'Av. Antônio da Costa Azevedo, 567 • Galeria Central, Sala 09 — Peixinhos, Olinda - PE',
+  attendanceNote:
+    'Atendimento em consultório e domiciliar (mediante agendamento)',
+  mapsEmbedUrl:
+    'https://maps.google.com/maps?q=Avenida%20Antonio%20da%20Costa%20Azevedo%20567%20Olinda%20PE&t=&z=16&ie=UTF8&iwloc=&output=embed',
+  mapsDirectionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
+    'Avenida Antônio da Costa Azevedo, 567, Peixinhos, Olinda - PE'
+  )}`,
+} as const
