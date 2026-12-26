@@ -182,7 +182,7 @@ export function AboutSection() {
                     <Icon className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
                   </span>
                   <div>
-                    <h3 className="font-serif text-[1.15rem] font-medium leading-snug text-espresso sm:text-[1.22rem]">
+                    <h3 className="font-sans text-[1.05rem] font-semibold leading-snug tracking-[-0.01em] text-espresso sm:text-[1.1rem]">
                       {highlight.title}
                     </h3>
                     <p className="mt-1 text-sm leading-relaxed text-espresso/70">

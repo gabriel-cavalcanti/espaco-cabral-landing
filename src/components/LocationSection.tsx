@@ -60,9 +60,12 @@ export function LocationSection() {
                   {LOCATION_INFO.title}
                 </h3>
 
-                <p className="mt-2 max-w-xl text-[0.94rem] leading-relaxed text-espresso/82 sm:text-[0.98rem]">
-                  {LOCATION_INFO.address}
-                </p>
+                <address className="mt-2 max-w-xl not-italic text-[0.94rem] leading-relaxed text-espresso/82 sm:text-[0.98rem]">
+                  <span className="block">{LOCATION_INFO.addressLine1}</span>
+                  <span className="block text-espresso/75">
+                    {LOCATION_INFO.addressLine2}
+                  </span>
+                </address>
 
                 <p className="mt-2.5 inline-flex items-start gap-2 text-xs leading-relaxed text-espresso/65 sm:items-center sm:text-[0.82rem]">
                   <CalendarCheck

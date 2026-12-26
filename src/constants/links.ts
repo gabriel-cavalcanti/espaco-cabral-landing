@@ -33,8 +33,8 @@ export const CONTACT_INFO = {
 
 export const LOCATION_INFO = {
   title: 'Espaço Cabral — Olinda',
-  address:
-    'Av. Antônio da Costa Azevedo, 567 • Galeria Central, Sala 09 — Peixinhos, Olinda - PE',
+  addressLine1: 'Av. Antônio da Costa Azevedo, 567, Galeria Central, Sala 09',
+  addressLine2: 'Peixinhos, Olinda - PE',
   attendanceNote:
     'Atendimento em consultório e domiciliar (mediante agendamento)',
   mapsEmbedUrl:

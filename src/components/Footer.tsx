@@ -46,7 +46,11 @@ export function Footer() {
                 {CLINIC_INFO.name}
               </span>
               <span className="mt-0.5 text-[11px] font-medium uppercase tracking-[0.15em] text-espresso/60">
-                Estética &amp; Cuidado • {CLINIC_INFO.city}
+                Estética &amp; Cuidado
+                <span aria-hidden="true" className="mx-2 text-marsala/45">
+                  |
+                </span>
+                {CLINIC_INFO.city}
               </span>
             </div>
           </a>
@@ -88,7 +92,11 @@ export function Footer() {
         {/* Bottom Legal & COREN Line */}
         <div className="mt-9 flex flex-col items-start justify-between gap-2 border-t border-marsala/12 pt-6 text-xs text-espresso/60 sm:flex-row sm:items-center">
           <p>
-            {CLINIC_INFO.role} {CLINIC_INFO.professional} • {CLINIC_INFO.coren}
+            {CLINIC_INFO.role} {CLINIC_INFO.professional}
+            <span aria-hidden="true" className="mx-2 text-marsala/45">
+              |
+            </span>
+            {CLINIC_INFO.coren}
           </p>
           <p>
             © {currentYear} {CLINIC_INFO.name}. Todos os direitos reservados.
