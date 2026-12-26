@@ -15,6 +15,11 @@ export const WHATSAPP_EVALUATION_URL = `${WHATSAPP_BASE_URL}?text=${encodeURICom
   WHATSAPP_PREFILLED_MESSAGE
 )}`
 
+export function getProcedureWhatsAppUrl(procedureTitle: string): string {
+  const message = `Olá Talita! Vim pelo site e gostaria de saber mais sobre ${procedureTitle}.`
+  return `${WHATSAPP_BASE_URL}?text=${encodeURIComponent(message)}`
+}
+
 export const SOCIAL_LINKS = {
   instagram: 'https://instagram.com/espaco.cabral',
   tiktok: 'https://tiktok.com/@espacocabrall',

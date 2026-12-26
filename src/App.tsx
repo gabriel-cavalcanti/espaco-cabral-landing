@@ -1,6 +1,7 @@
 import { MotionConfig } from 'framer-motion'
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
+import { ServicesSection } from './components/ServicesSection'
 
 export default function App() {
   return (
@@ -9,6 +10,7 @@ export default function App() {
         <Header />
         <main>
           <Hero />
+          <ServicesSection />
         </main>
       </div>
     </MotionConfig>
